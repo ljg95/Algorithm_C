@@ -1,2 +1,4 @@
 Makefile
 *.exe
+/code/*
+!/code/Makefile

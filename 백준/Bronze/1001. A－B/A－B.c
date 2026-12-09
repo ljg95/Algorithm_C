@@ -3,7 +3,7 @@
 
 #include <stdio.h>
 
-int sum(int a, int b);
+int minus(int a, int b);
 
 int main() {
 	int a, b;
